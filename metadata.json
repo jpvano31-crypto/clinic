@@ -1,0 +1,9 @@
+
+{
+  "name": "CliniSync SaaS",
+  "description": "A comprehensive clinic management and scheduling SaaS platform for health, dental, and wellness professionals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
